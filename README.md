@@ -152,7 +152,7 @@ git clone <your-github-repository-url>
 ### Step 2: Navigate to the Project Folder
 
 ```bash
-cd amazon-product-app
+cd product-listing-app
 ```
 
 ### Step 3: Install Dependencies
