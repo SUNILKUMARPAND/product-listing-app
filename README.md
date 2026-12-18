@@ -303,8 +303,8 @@ It provides a foundation for developing more advanced e-commerce applications.
 
 ## 12. Project Links
 
-- **GitHub Repository:** Add your GitHub repository URL.
-- **Live Demo:** Add your deployed Vercel or Netlify URL.
+- **GitHub Repository:** - https://github.com/SUNILKUMARPAND/product-listing-app
+- **Live Demo:** - https://cart-products-app.netlify.app
 
 ## 13. Developer Information
 
